@@ -4,6 +4,11 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+### Security
+
+- Next.js 16.2.9 to 16.5.3 and compatible npm updates: `npm audit` reports no known
+  vulnerability.
+
 ## [0.3.0] - 2026-10-09
 
 ### Changed
